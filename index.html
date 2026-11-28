@@ -1,0 +1,144 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LUMEN Photography – Portfolio &amp; Bookings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap">
+<link rel="stylesheet" href="Styles.css">
+</head>
+<body data-page="home">
+
+<header><div class="w"><div class="top">
+  <a class="brand" href="#home" aria-label="LUMEN Photography home">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="32" cy="32" r="14" fill="none" stroke="#c9a26b" stroke-width="3"/><circle cx="32" cy="32" r="5" fill="#c9a26b"/><path d="M32 3v10M61 32H51" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <span class="wm">LUMEN<small>PHOTOGRAPHY</small></span>
+  </a>
+  <nav class="links" id="nav">
+    <a href="#home" data-p="home">Home</a>
+    <a href="#portfolio" data-p="portfolio">Portfolio</a>
+    <a href="#about" data-p="about">About</a>
+    <a href="#services" data-p="services">Services</a>
+    <a href="#contact" data-p="contact">Contact</a>
+    <a href="#contact" class="cta" data-p="book">Book a session</a>
+  </nav>
+  <button class="burger" id="bg" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></div></header>
+
+<main>
+
+<!-- HOME -->
+<div class="page" id="p-home">
+  <section class="hero">
+    <div class="in">
+      <span class="eyebrow">WEDDINGS · PORTRAITS · EVENTS</span>
+      <h1>Real moments, <em>beautifully kept</em></h1>
+      <p>Natural, honest photography for people who want their story told without the stiff poses.</p>
+      <a class="btn" href="#contact">Book a session</a>
+      <a class="btn ghost" href="#portfolio">View portfolio</a>
+    </div>
+  </section>
+  <div class="w">
+    <h2 class="sec-t">Selected work</h2>
+    <div class="masonry" id="featured"></div>
+    <div style="text-align:center;margin:26px 0"><a class="btn dark" href="#portfolio">See full portfolio</a></div>
+    <section class="split">
+      <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1000&q=70" alt="Photographer with camera" loading="lazy">
+      <div><span class="eyebrow dk">HOW IT WORKS</span><h2>Easy to book, easy to enjoy</h2><p>Choose a session, pick a date and send your details. I’ll confirm on WhatsApp, plan the shoot with you and deliver your edited gallery online.</p><a class="btn dark" href="#services">View sessions</a></div>
+    </section>
+  </div>
+</div>
+
+<!-- PORTFOLIO -->
+<div class="page" id="p-portfolio"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1400&q=70')"><h1>Portfolio</h1></div>
+  <div class="filters" id="filters"></div>
+  <div class="masonry" id="gallery"></div>
+</div></div>
+
+<!-- ABOUT -->
+<div class="page" id="p-about"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=1400&q=70')"><h1>About</h1></div>
+  <div class="two">
+    <div>
+      <h2>Hi, I’m your photographer</h2>
+      <p>I’m a Lagos-based photographer who loves honest light, candid laughter and the small moments people forget to notice.</p>
+      <p>I keep sessions relaxed and guide you gently, so you look and feel like yourself. My style is natural, warm and timeless.</p>
+      <p>From weddings to portraits and events, my goal is the same: photos you’ll still love in twenty years.</p>
+      <a class="btn dark" href="#contact">Let’s work together</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=900&q=70" alt="Photographer portrait" loading="lazy">
+  </div>
+  <div class="stats"><div><b>8+</b>Years shooting</div><div><b>300+</b>Sessions delivered</div><div><b>48h</b>Sneak-peek delivery</div></div>
+  <h2 class="sec-t">Behind the lens</h2>
+  <div class="gal three">
+    <figure><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="Camera gear" loading="lazy"><figcaption>The gear</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="On location" loading="lazy"><figcaption>On location</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=700&q=70" alt="Editing desk" loading="lazy"><figcaption>The edit</figcaption></figure>
+  </div>
+</div></div>
+
+<!-- SERVICES -->
+<div class="page" id="p-services"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=70')"><h1>Sessions &amp; Services</h1></div>
+  <div class="svc" id="svcGrid"></div>
+  <section class="split">
+    <img src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=1000&q=70" alt="Editing photos" loading="lazy">
+    <div><span class="eyebrow dk">WHAT YOU GET</span><h2>Every session includes</h2><p>A relaxed planning call, professional editing, a private online gallery and high-resolution downloads you can print anywhere.</p><a class="btn dark" href="#contact">Book now</a></div>
+  </section>
+</div></div>
+
+<!-- CONTACT / BOOKING -->
+<div class="page" id="p-contact"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1400&q=70')"><h1>Book a Session</h1></div>
+  <div class="cgrid">
+    <div class="panel">
+      <h3>Booking request</h3>
+      <p class="sub">Tell me about your shoot. I’ll reply on WhatsApp to confirm availability.</p>
+      <input class="f" id="bName" placeholder="Your name">
+      <input class="f" id="bPhone" type="tel" placeholder="Phone / WhatsApp number">
+      <select class="f" id="bSvc"></select>
+      <div class="two-f"><input class="f" id="bDate" type="date"><input class="f" id="bTime" type="time"></div>
+      <input class="f" id="bLoc" placeholder="Location / venue">
+      <textarea class="f" id="bMsg" rows="3" placeholder="Anything else I should know?"></textarea>
+      <p class="err" id="bErr"></p>
+      <button class="btn dark" id="bSend">Send booking request</button>
+    </div>
+    <div class="info">
+      <img class="cimg" src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=800&q=70" alt="Photographer at work" loading="lazy">
+      <div><span class="i">📍</span><div><b>Studio</b><br>Your studio address here, Lagos, Nigeria</div></div>
+      <div><span class="i">📞</span><div><b>Phone / WhatsApp</b><br><a href="https://wa.me/2340000000000" target="_blank" rel="noopener">+234 000 000 0000</a></div></div>
+      <div><span class="i">🕐</span><div><b>Hours</b><br>Mon – Sat: 9:00 AM – 6:00 PM</div></div>
+      <div><span class="i">✉️</span><div><b>Email</b><br><a href="mailto:hello@lumenphoto.com">hello@lumenphoto.com</a></div></div>
+    </div>
+  </div>
+  <div class="map"><iframe title="Studio location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Lagos,Nigeria&amp;output=embed"></iframe></div>
+</div></div>
+
+</main>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lbx" id="lbClose" aria-label="Close">×</button>
+  <button class="lbn prev" id="lbPrev" aria-label="Previous">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lbn next" id="lbNext" aria-label="Next">›</button>
+</div>
+
+<footer><div class="w">
+  <div class="fg">
+    <div>
+      <a class="brand" href="#home"><svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="32" cy="32" r="14" fill="none" stroke="#c9a26b" stroke-width="3"/><circle cx="32" cy="32" r="5" fill="#c9a26b"/></svg><span class="wm">LUMEN<small>PHOTOGRAPHY</small></span></a>
+      <p style="font-size:.9rem;line-height:1.6;margin-top:10px">Real moments, beautifully kept.</p>
+    </div>
+    <div><h4>Explore</h4><a href="#home">Home</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+    <div><h4>Studio hours</h4><p style="font-size:.9rem;line-height:1.6">Mon – Sat<br>9:00 AM – 6:00 PM</p></div>
+    <div><h4>Get in touch</h4><a href="https://wa.me/2340000000000" target="_blank" rel="noopener">+234 000 000 0000</a><a href="mailto:hello@lumenphoto.com">hello@lumenphoto.com</a><a href="#contact">Book a session</a></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> LUMEN Photography. All rights reserved.</div>
+</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
